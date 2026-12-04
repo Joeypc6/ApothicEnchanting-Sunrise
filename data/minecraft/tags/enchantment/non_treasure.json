@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "apothic_enchanting:endless_quiver", "required": false },
+    { "id": "apothic_enchanting:icy_thorns", "required": false }
+  ]
+}

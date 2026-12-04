@@ -1,0 +1,20 @@
+{
+  "description": {
+    "translate": "enchantment.apothic_enchanting.endless_quiver",
+    "fallback": "Endless Quiver",
+    "color": "dark_green"
+  },
+  "supported_items": "#minecraft:enchantable/bow",
+  "exclusive_set": "minecraft:infinity",
+  "weight": 1,
+  "max_level": 1,
+  "slots": ["hand"],
+  "min_cost": { "base": 60, "per_level_above_first": 0 },
+  "max_cost": { "base": 200, "per_level_above_first": 0 },
+  "anvil_cost": 10,
+  "effects": {
+    "minecraft:ammo_use": [
+      { "effect": { "type": "minecraft:set", "value": 0.0 } }
+    ]
+  }
+}
