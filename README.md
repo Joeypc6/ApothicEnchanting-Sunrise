@@ -29,8 +29,10 @@ custom table menu or an API addition.
 **Parity: 1%** (1 of 108 features the same as Java). See [PARITY.md](PARITY.md)
 for each row and the known issues, and [CHANGELOG.md](CHANGELOG.md).
 
-Screenshots: none yet. The enchanting table, shelves and library aren't ported,
-so there is nothing new to show in game.
+![A diamond chestplate tooltip with Protection IV and Icy Thorns III](docs/images/chestplate.png)
+
+Icy Thorns on a diamond chestplate. Protection still can't share the item with
+the other protections (see above).
 
 Run `cargo sunrise-mod build --with ../ApothicAttributes-Sunrise` to create
 `target/sunrise-mod/apothic_enchanting.smod`.
