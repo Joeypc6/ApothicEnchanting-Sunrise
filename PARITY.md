@@ -68,24 +68,24 @@ Port target: Sunrise Dev 814d486 (2026-12-02). Evidence: unit tests and tests/in
 | Enchantment | Icy Thorns | Untested | Defined; applies to a chestplate and excludes Thorns in game; its effect is not tested |
 | Enchantment | Infusion | Untested | Defined; not tested |
 | Enchantment | Shield Bash | Untested | Defined; applies to a shield in game; its effect is not tested |
-| Enchantment | Berserker's Fury | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Boon of the Earth | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Chainsaw | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Chromatic | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Crescendo of Bolts | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Growth Serum | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Knowledge of the Ages | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Life Mending | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Miner's Fervor | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Nature's Blessing | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Rebounding | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Reflective Defenses | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Scavenger | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Stable Footing | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Tempting | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Worker Exploitation | Engine-blocked | Mods can't register enchantment effect component types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Protection and Sharpness lose their exclusive sets | Engine-blocked | A package can't replace vanilla enchantment data; tested in game, still exclusive (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
-| Enchantment | Exponential level-based value type | Engine-blocked | Mods can't register level-based value types (no Sunrise issue filed yet; recorded in the port workspace's API gap list) |
+| Enchantment | Berserker's Fury | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Boon of the Earth | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Chainsaw | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Chromatic | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Crescendo of Bolts | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Growth Serum | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Knowledge of the Ages | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Life Mending | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Miner's Fervor | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Nature's Blessing | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Rebounding | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Reflective Defenses | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Scavenger | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Stable Footing | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Tempting | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Worker Exploitation | Engine-blocked | Mods can't register enchantment effect component types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
+| Enchantment | Protection and Sharpness lose their exclusive sets | Engine-blocked | A package can't replace vanilla enchantment data; tested in game, still exclusive ([sunrise#8071](https://github.com/sunrise-org/sunrise/issues/8071)) |
+| Enchantment | Exponential level-based value type | Engine-blocked | Mods can't register level-based value types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
 | Enchantment | Enchantment level caps and clamping | Missing | Not implemented |
 | Mechanic | Max Eterna attribute | Same | Registered with Java's range; accepted on mobs in game |
 | Mechanic | Table stats: shelf caps, Eterna, Quanta, Arcana, clues, stability | Same | Unit tests in tests/table_stats.rs against Java's aggregation |
