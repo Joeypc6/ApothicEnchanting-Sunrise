@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "apothic_enchanting:berserkers_fury",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:life_mending",
+      "required": false
+    }
+  ]
+}

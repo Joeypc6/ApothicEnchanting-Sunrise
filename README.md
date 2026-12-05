@@ -2,19 +2,25 @@
 
 Work in progress against Apothic Enchanting 2.1.0 for Minecraft Java Edition 26.1.2.
 The native package uses Sunrise 26.3 and the public SDK at
-`ba1f24e4ad41246b558230aa665539dc768b1287`. Its manifest requires the companion
+`814d486a73389a36d02a4e5b1e04e43edd13a439` (Dev 2026-12-02). Its manifest requires the companion
 Apothic Attributes 3.1.0 port. The upstream Java mod requires Apothic
 Attributes 3.0.0 or later and Placebo 10.0.0 or later.
 
-The first native pass registers Max Eterna and defines Endless Quiver and Icy
-Thorns with their Java IDs, costs, compatibility, and effect parameters. The
+The native pass registers Max Eterna and defines Endless Quiver, Icy Thorns,
+Infusion and Shield Bash with their Java IDs, costs, compatibility, and effect
+parameters. The Corrupted damage type is defined with its tags, and Java's exclusive-set
+tag removals are included. Java also overrides vanilla Protection and Sharpness
+so that they combine with the other protections and damage enchantments, but a
+Sunrise package can't replace vanilla data, so they stay exclusive for now. The
 Rust table-stat module implements shelf cap ordering, Eterna, Quanta, Arcana,
 clues, filtering, treasure, and stability aggregation. The tests cover the
 calculation directly.
 
 Java parity is pending for in-world shelf progression, table menus and offer
 generation, infusion, anvil and loot rules, the Enchantment Library, and the
-remaining enchantments. The public SDK pin exposes reads of vanilla offers and
+fifteen remaining enchantments. Those need custom level-based value types and
+custom enchantment effect components, which the SDK cannot register yet. The
+public SDK pin exposes reads of vanilla offers and
 cost changes, so implementing the full Java offer and clue flow requires a
 custom table menu or an API addition.
 

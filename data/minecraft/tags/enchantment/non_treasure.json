@@ -1,7 +1,81 @@
 {
   "replace": false,
   "values": [
-    { "id": "apothic_enchanting:endless_quiver", "required": false },
-    { "id": "apothic_enchanting:icy_thorns", "required": false }
+    {
+      "id": "apothic_enchanting:berserkers_fury",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:boon_of_the_earth",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:chainsaw",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:chromatic",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:crescendo_of_bolts",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:endless_quiver",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:growth_serum",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:icy_thorns",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:knowledge_of_the_ages",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:life_mending",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:miners_fervor",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:natures_blessing",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:rebounding",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:reflective_defenses",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:scavenger",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:shield_bash",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:stable_footing",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:tempting",
+      "required": false
+    },
+    {
+      "id": "apothic_enchanting:worker_exploitation",
+      "required": false
+    }
   ]
 }
