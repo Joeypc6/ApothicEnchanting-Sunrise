@@ -1,6 +1,6 @@
 id = "apothic_enchanting"
 name = "Apothic Enchanting"
-version = "2.1.0"
+version = "2.1.0-alpha.1"
 description = "Work-in-progress native Sunrise port of Apothic Enchanting."
 authors = ["Joeypc6", "Shadows_of_Fire"]
 license = "MIT"
@@ -15,4 +15,4 @@ sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"
 mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
 
 [dependencies]
-apothic_attributes = "=3.1.0"
+apothic_attributes = "=3.1.0-alpha.1"

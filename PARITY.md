@@ -2,13 +2,13 @@
 
 Audited 2026-12-05. Original: Apothic Enchanting 2.1.0 for Minecraft Java 26.1.2 (Shadows-of-Fire/Apothic-Enchanting at 4d167fd).
 
-**Parity: 2% (2 of 108 rows are Same).**
+**Parity: 1% (1 of 108 rows are Same).**
 
-Same 2, Differs 0, Missing 83, Engine-blocked 18, Untested 5.
+Same 1, Differs 0, Missing 83, Engine-blocked 18, Untested 6.
 
 Parity is the number of Same rows divided by all rows, rounded to a whole number. A row without test or in-game evidence is Untested and does not count as Same.
 
-Port target: Sunrise Dev 814d486 (2026-12-02). Evidence: unit tests and tests/ingame.sh (11 of 11 pass on a Linux test machine, 2026-12-05).
+Port target: Sunrise Dev 814d486 (2026-12-02). Evidence: unit tests (`cargo test`). In-game evidence counts only from a Windows PC run; tests/ingame.sh passed 11 of 11 on a Linux test machine (2026-12-05), which doesn't count, so those rows are Untested until the PC run.
 
 | Area | Feature | Status | Notes |
 |---|---|---|---|
@@ -87,7 +87,7 @@ Port target: Sunrise Dev 814d486 (2026-12-02). Evidence: unit tests and tests/in
 | Enchantment | Protection and Sharpness lose their exclusive sets | Engine-blocked | A package can't replace vanilla enchantment data; tested in game, still exclusive ([sunrise#8071](https://github.com/sunrise-org/sunrise/issues/8071)) |
 | Enchantment | Exponential level-based value type | Engine-blocked | Mods can't register level-based value types ([sunrise#8070](https://github.com/sunrise-org/sunrise/issues/8070)) |
 | Enchantment | Enchantment level caps and clamping | Missing | Not implemented |
-| Mechanic | Max Eterna attribute | Same | Registered with Java's range; accepted on mobs in game |
+| Mechanic | Max Eterna attribute | Untested | Registered with Java's range; accepted on mobs in game on the Linux test machine, which doesn't count as evidence; Windows PC run pending |
 | Mechanic | Table stats: shelf caps, Eterna, Quanta, Arcana, clues, stability | Same | Unit tests in tests/table_stats.rs against Java's aggregation |
 | Mechanic | Enchanting stat data for each shelf block | Missing | Not implemented |
 | Mechanic | Offer generation with Quanta and Arcana | Missing | Needs a custom table menu |
